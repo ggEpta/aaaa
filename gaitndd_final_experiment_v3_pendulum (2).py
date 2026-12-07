@@ -80,7 +80,7 @@ from sklearn.svm import SVC
 from sklearn.inspection import permutation_importance
 import joblib
 import os
-os.environ["TABPFN_TOKEN"] = "tabpfn_sk_onjptDZMZgwjXv84HyAieRzhCqL2qpIOns31UIBV71Q"
+os.environ["TABPFN_TOKEN"] = "token"
 
 
 # =============================================================================
