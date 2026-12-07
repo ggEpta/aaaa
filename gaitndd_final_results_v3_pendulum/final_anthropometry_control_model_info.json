@@ -1,0 +1,19 @@
+{
+  "feature_set": "anthropometry_control",
+  "features": [
+    "age_years",
+    "height_m",
+    "weight_kg",
+    "sex_male",
+    "bmi",
+    "walking_speed_m_s"
+  ],
+  "selected_model_family": "ExtraTreesClassifier",
+  "best_params": {
+    "model": "ExtraTreesClassifier(class_weight='balanced', n_estimators=160, n_jobs=1,\n                     random_state=42)",
+    "model__max_depth": 5,
+    "model__min_samples_leaf": 2
+  },
+  "inner_cv_best_macro_f1": 0.64509102009102,
+  "warning": "Модель переобучена на всех участниках; её train score не является независимой оценкой качества."
+}
