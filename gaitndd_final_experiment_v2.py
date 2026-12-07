@@ -77,8 +77,6 @@ from sklearn.feature_selection import SelectKBest, mutual_info_classif
 from sklearn.preprocessing import StandardScaler, label_binarize
 from sklearn.svm import SVC
 import joblib
-import os
-os.environ["TABPFN_TOKEN"] = "tabpfn_sk_onjptDZMZgwjXv84HyAieRzhCqL2qpIOns31UIBV71Q"
 
 
 # =============================== USER SETTINGS ===============================
