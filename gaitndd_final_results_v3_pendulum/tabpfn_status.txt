@@ -1,4 +1,0 @@
-TabPFN status: available (version 10.3.0)
-TabPFN is considered only for the main gait/pendulum and anthropometry-control feature sets.
-Import availability does not guarantee that model weights/license access are ready; the first fit may need to download the pretrained weights.
-For headless authentication, set TABPFN_TOKEN in the OS environment; never put it in source code.
